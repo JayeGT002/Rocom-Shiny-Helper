@@ -21,7 +21,7 @@
       "title": "噼啪鸟",
       "sprites": ["噼啪鸟"],
       "perSeason": {
-        "S1": { "state": "unavailable", "remark": "当季异色名单含电系精灵（拉特/粉星仔/双灯鱼）" },
+        "S1": { "state": "unavailable", "remark": "当季异色名单含电系精灵（拉特/粉粉星/双灯鱼）" },
         "S2": { "state": "available", "remark": "电系炫光迪迪属 S2 蛋组池（该机制暂不收录），不导致混池失效" },
         "S3": { "state": "available", "remark": "当季无异色名单无电系精灵" },
         "S4": { "state": "available", "remark": "当季异色名单无电系精灵" },

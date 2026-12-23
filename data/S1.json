@@ -72,8 +72,7 @@
     },
     {
       "name": "粉星仔",
-      "attr1": "电",
-      "attr2": "幻",
+      "attr1": "幻",
       "group": "season"
     },
     {
@@ -96,7 +95,8 @@
     },
     {
       "name": "粉粉星",
-      "attr1": "幻",
+      "attr1": "电",
+      "attr2": "幻",
       "group": "season"
     },
     {

@@ -229,7 +229,7 @@
       "mixPool": "",
       "coin": 6000,
       "obtain": "抓20只最高阶课题领取",
-      "attrFull": "火/电"
+      "attrFull": "火/冰"
     },
     {
       "name": "怒目怂猫",
@@ -386,7 +386,8 @@
         },
         {
           "name": "梦悠悠（穿星星睡衣的样子）",
-          "season": "常驻精灵"
+          "season": "常驻精灵",
+          "attrFull": "幽/光"
         }
       ],
       "notBeforeSeason": "",
@@ -557,7 +558,7 @@
     },
     {
       "name": "电企鹅",
-      "attr": "电",
+      "attr": "冰",
       "value": 80,
       "stages": [
         "小电企鹅",
@@ -569,7 +570,7 @@
       "mixPool": "",
       "coin": 6000,
       "obtain": "抓20只最高阶课题领取",
-      "attrFull": "电/电"
+      "attrFull": "冰/电"
     },
     {
       "name": "白金独角兽",
